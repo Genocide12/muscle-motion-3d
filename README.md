@@ -1,3 +1,14 @@
+<!-- GEN-CATALOG-OVERVIEW -->
+## О проекте / About
+
+**RU.** Интерактивная 3D-модель человека с атласом мышц, модельной оценкой биомеханики и домашними тренировками. Расчёты не являются клиническими измерениями.
+
+**EN.** Interactive 3D human model with a muscle atlas, biomechanical estimates and home workouts. Estimates are not clinical measurements.
+
+[Каталог / Portfolio](https://genocide12.github.io/) · [GitHub](https://github.com/Genocide12/muscle-motion-3d) · [Открыть / Open](https://genocide12.github.io/muscle-motion-3d/)
+
+<!-- /GEN-CATALOG-OVERVIEW -->
+
 # MuscleMotion 3D — интерактивный атлас мышц и домашний тренер
 
 Одностраничное приложение (один файл `index.html`, без сборки и сервера): интерактивная 3D-модель человека с мышечным атласом, биомеханикой и встроенной домашней тренировкой с звуковым и голосовым таймером.
