@@ -1,3 +1,24 @@
+<!-- GEN-REPO-SHOWCASE -->
+<p align="center"><img src=".github/gen-cover.svg" alt="MuscleMotion 3D — project cover" width="100%"></p>
+
+# MuscleMotion 3D
+
+[Русский](#русский) · [English](#english) · [Website](https://genocide12.github.io/muscle-motion-3d/) · [Releases](https://github.com/Genocide12/muscle-motion-3d/releases) · [Issues](https://github.com/Genocide12/muscle-motion-3d/issues) · [GEN Projects](https://genocide12.github.io/)
+
+## Русский
+
+Интерактивная 3D-модель человека с атласом мышц, модельной оценкой биомеханики и домашними тренировками. Расчёты не являются клиническими измерениями.
+
+[Инструкции и запуск](.github/GEN-GUIDE.md)
+
+## English
+
+Interactive 3D human model with a muscle atlas, biomechanical estimates and home workouts. Estimates are not clinical measurements.
+
+[Setup and release notes](.github/GEN-GUIDE.md)
+
+<!-- /GEN-REPO-SHOWCASE -->
+
 <!-- GEN-CATALOG-OVERVIEW -->
 ## О проекте / About
 
